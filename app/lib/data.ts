@@ -1,3 +1,12 @@
+export async function fetchUsers() {
+  try {
+    const users = await sql`SELECT id, name, email FROM users ORDER BY name ASC`;
+    return users;
+  } catch (err) {
+    console.error('Database Error:', err);
+    throw new Error('Failed to fetch users.');
+  }
+}
 import postgres from 'postgres';
 import {
   CustomerField,

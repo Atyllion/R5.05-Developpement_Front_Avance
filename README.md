@@ -6,4 +6,9 @@ For more information, see the [course curriculum](https://nextjs.org/learn) on t
 
 pour démarrer : pnpm dev
 
+## Auth
 auth : user@nextmail.com - 123456
+nouveau auth : donzaudf@gmail.com - Mdp963.
+
+## A faire
+nouveau compte + sidebar : voir les users (liste édition, suppression) + 
